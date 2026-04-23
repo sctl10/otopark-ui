@@ -1,0 +1,41 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #f3f4f6; /* Dashboard arka plan rengiyle uyumlu */
+  --border: #e5e4e7;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Otopark Panelimiz için Panel Resetleme */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* KUTU SINIRINI KALDIRDIK VE TAM EKRAN YAPTIK */
+#root {
+  width: 100%;       /* Artık 1126px ile sınırlı değil */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Başlıklar ve diğerleri senin tasarımınla uyumlu kalıyor */
+h1, h2 {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 1rem;
+}
